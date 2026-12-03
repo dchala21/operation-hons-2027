@@ -1,0 +1,3 @@
+Farmly sensor configuration
+Temperature threshold: 35
+Oxygen threshold: 6

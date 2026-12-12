@@ -108,7 +108,7 @@ logs = parse_logs(filename)
 generate_report(logs)
 # successful_attempts,failed_attempts =count_attempts(logs)
 
-failed_ip_attempts = count_failed_ips(logs)
+# failed_ip_attempts = count_failed_ips(logs)
 
 # sus_attempts = detect_suspicious_ips(failed_ip_attempts)
 
@@ -120,7 +120,7 @@ failed_ip_attempts = count_failed_ips(logs)
 # print(sus_attempts)
 
 
-print(calculate_failure_rate(0, 0))
-print(detect_suspicious_ips(failed_ip_attempts, 2))
-print(detect_suspicious_ips(failed_ip_attempts, 5))
-print(count_attempts([]))
+# print(calculate_failure_rate(0, 0))
+# print(detect_suspicious_ips(failed_ip_attempts, 2))
+# print(detect_suspicious_ips(failed_ip_attempts, 5))
+# print(count_attempts([]))
